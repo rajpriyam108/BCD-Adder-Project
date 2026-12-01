@@ -1,0 +1,6 @@
+## Required libraries for BCD Adder Project 
+
+streamlit
+matplotlib
+numpy
+pandas
